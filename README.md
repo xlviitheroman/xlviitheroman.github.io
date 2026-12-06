@@ -2,7 +2,7 @@
 
 Personal site source for [https://xlviitheroman.github.io/](https://xlviitheroman.github.io/).
 
-This repository currently holds a simple placeholder page. It will be customized into a high-level overview of capabilities and projects.
+This is a one-page overview of Adam's capabilities and selected projects. The only contact path is [LinkedIn](https://www.linkedin.com/in/adam--kelley/).
 
 GitHub Pages is published from the `main` branch root. A custom domain may be added later; it is not configured yet.
 
