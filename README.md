@@ -2,7 +2,7 @@
 
 Personal site source for [https://xlviitheroman.github.io/](https://xlviitheroman.github.io/).
 
-This is a one-page overview of Adam's capabilities and selected projects. The only contact path is [LinkedIn](https://www.linkedin.com/in/adam--kelley/).
+This is a one-page overview of Adam's capabilities and selected projects. Contact is [LinkedIn](https://www.linkedin.com/in/adam--kelley/). The site also links to [GitHub](https://github.com/xlviitheroman).
 
 GitHub Pages is published from the `main` branch root at [https://xlviitheroman.github.io/](https://xlviitheroman.github.io/). `adamgenekelley.com` is intended to forward to that URL from Squarespace, and is not set as a GitHub Pages custom domain, so the github.io address will not redirect back and create a loop.
 
