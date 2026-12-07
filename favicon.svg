@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="A">
-  <rect width="32" height="32" rx="7.040" fill="#1b4a3c"/>
-  <path fill="#f4f1ea" fill-rule="evenodd" transform="matrix(0.026240 0 0 -0.026240 7.2883 25.3910)" d="M300 534 208 257H391ZM7 0V47L89 59L298 667H380L589 54L657 46V0H368V46L456 57L408 205H190L142 60L229 47V0Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="AK">
+  <rect width="32" height="32" rx="7.040" fill="#b3122e"/>
+  <path fill="#ffffff" fill-rule="evenodd" transform="matrix(0.017920 0 0 -0.017920 6.3949 22.2541)" d="M457 0 414 171H200L157 0H20L218 698H400L598 0ZM336 447 314 568H298L276 447L235 286H379Z"/>
+  <path fill="#ffffff" fill-rule="evenodd" transform="matrix(0.017920 0 0 -0.017920 14.1005 22.2541)" d="M292 309 211 199V0H68V698H211V472L205 361H221L290 472L442 698H604L393 407L622 0H454Z"/>
 </svg>

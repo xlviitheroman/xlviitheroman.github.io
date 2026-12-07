@@ -5,8 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Adam Kelley</title>
   <meta name="description" content="Adam Kelley is a lead engineer in Jacksonville, FL. He builds automation and practical systems that make technology work with less friction and less waste.">
-  <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#12110f" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#2a0a10">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -22,30 +21,16 @@
   <meta name="twitter:description" content="Lead Engineer in Jacksonville, FL. Automation and practical systems that make technology work with less friction and less waste.">
   <style>
     :root {
-      color-scheme: light dark;
-      --bg: #f4f1ea;
-      --fg: #1a1916;
-      --muted: #5b574f;
-      --line: #d8d2c6;
-      --card: #fffcf6;
-      --accent: #1b4a3c;
-      --accent-hover: #14362c;
-      --on-accent: #f4f1ea;
-      --shadow: 0 1px 0 rgba(26, 25, 22, 0.04);
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #12110f;
-        --fg: #ece8e1;
-        --muted: #ada79c;
-        --line: #2c2a26;
-        --card: #1b1a17;
-        --accent: #9dcfb8;
-        --accent-hover: #b7dfcd;
-        --on-accent: #12110f;
-        --shadow: 0 1px 0 rgba(0, 0, 0, 0.25);
-      }
+      color-scheme: dark;
+      --bg: #2a0a10;
+      --fg: #f6eef0;
+      --muted: #d4b3b8;
+      --line: #7a2c38;
+      --card: #3d1219;
+      --accent: #f0a3ad;
+      --accent-hover: #ffc2c8;
+      --on-accent: #2a0a10;
+      --shadow: 0 1px 0 rgba(0, 0, 0, 0.28);
     }
 
     * { box-sizing: border-box; }
@@ -289,6 +274,12 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--muted);
+    }
+
+    .contact-form input::placeholder,
+    .contact-form textarea::placeholder {
+      color: var(--muted);
+      opacity: 1;
     }
 
     .contact-form input,
